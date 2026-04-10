@@ -1,0 +1,1152 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EcoAbit</title>
+  <meta name="description" content="EcoAbit connects residents, landlords, housing associations, letting agencies, and local authorities through a verified Eco-Score — turning everyday sustainable behaviour into financial rewards and compliance evidence." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=2" />
+  <link rel="icon" href="images/EcoAbit Logo file/20260301_082520.jpg" type="image/jpeg" sizes="512x512" />
+  <link rel="apple-touch-icon" href="images/EcoAbit Logo file/20260301_082520.jpg" sizes="180x180" />
+  <link rel="shortcut icon" href="images/EcoAbit Logo file/20260301_082520.jpg" type="image/jpeg" />
+</head>
+<body>
+<div id="scrollProgress" aria-hidden="true"></div>
+
+<!-- ══════════════════════════════════════════════════════════
+     NAVIGATION
+══════════════════════════════════════════════════════════ -->
+<nav class="nav" role="navigation" aria-label="Main navigation">
+  <div class="nav__inner">
+    <a href="#" class="nav__logo" aria-label="EcoAbit home">
+      <img src="images/logo.png.png" alt="EcoAbit logo" />
+    </a>
+
+    <div class="nav__links">
+      <a href="#" class="active">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#impact">Impact</a>
+      <a href="#landlords">Landlords</a>
+      <a href="#pricing">Pricing</a>
+    </div>
+
+    <div class="nav__ctas">
+      <a href="#contact" class="btn btn-contact">Contact Us</a>
+    </div>
+
+    <button class="nav__burger" id="navBurger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile nav -->
+<div class="nav__mobile" id="mobileNav" role="dialog" aria-label="Mobile navigation">
+  <a href="#">Home</a>
+  <a href="#about">About Us</a>
+  <a href="#how-it-works">How It Works</a>
+  <a href="#impact">Impact</a>
+  <a href="#landlords">Landlords</a>
+  <a href="#pricing">Pricing</a>
+  <div class="mobile-ctas">
+    <a href="#contact" class="btn btn-primary">Contact Us</a>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════════════
+     HERO
+══════════════════════════════════════════════════════════ -->
+<section class="hero">
+  <div class="container">
+    <div class="hero__inner">
+      <h1 class="hero__heading">Make Sustainability<br>Worth Something.</h1>
+      <p class="hero__sub">EcoAbit measures real household impact and rewards the behaviours that help achieve Net Zero.</p>
+      <div class="hero__ctas">
+        <button class="btn-cta btn-cta--green" id="landlordAuthBtn">
+          <span class="btn-cta__text">Get Started</span>
+          <span class="btn-cta__icon">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M3 13L13 3M13 3H6M13 3V10" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Organic wavy bottom edge -->
+  <div class="hero__wave" aria-hidden="true">
+    <svg viewBox="0 0 1440 100" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,60 C180,100 360,20 540,55 C720,90 900,15 1080,50 C1260,85 1380,30 1440,45 L1440,100 L0,100 Z" fill="#E8F5E3"/>
+    </svg>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════
+     STATS / IMPACT NUMBERS — Expandable cards
+══════════════════════════════════════════════════════════ -->
+<section class="dotgrid-section" id="impact-stats">
+  <div class="dotgrid-inner container">
+
+    <div class="ec-section-header">
+      <h2 class="ec-section-title">The Rules Are Changing.<br>Preparation Starts Now.</h2>
+      <p class="ec-section-sub"><strong>From recycling reforms to Net Zero targets, new compliance requirements are already confirmed. EcoAbit helps landlords and housing providers stay ahead of them.</strong></p>
+    </div>
+
+    <!-- Expandable service cards -->
+    <div class="ec-cards">
+
+      <!-- Card 1: Simpler Recycling Reforms -->
+      <div class="ec-card reveal"
+           data-ec-img="images/SRR.png.jpg"
+           data-ec-alt="Simpler Recycling Reforms"
+           data-ec-category="Compliance &amp; Regulation"
+           data-ec-title="Simpler Recycling Reforms"
+           data-ec-body="ec-body-1">
+        <div class="ec-card__img-wrap">
+          <img src="images/SRR.png.jpg" alt="Simpler Recycling Reforms" class="ec-card__img" loading="lazy"/>
+        </div>
+        <div class="ec-card__footer">
+          <div class="ec-card__meta">
+            <p class="ec-card__category">Compliance &amp; Regulation</p>
+            <h3 class="ec-card__title">Simpler Recycling Reforms</h3>
+          </div>
+          <button class="ec-card__plus" aria-label="Open card">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+          </button>
+        </div>
+      </div>
+      <template id="ec-body-1">
+        <p class="ec-modal__date">March 2026</p>
+        <p>From 31 March 2026, the UK Government's Simpler Recycling reforms require local authorities in England to introduce consistent recycling collections across households. Dry recyclables, food waste and general waste must be separated into dedicated waste streams.</p>
+        <p>For landlords and housing associations managing apartment blocks and shared residential buildings, this introduces a new operational challenge.</p>
+        <p>If recycling streams become contaminated or incorrectly sorted, councils may reject the entire load. This can lead to additional collection costs, landfill diversion charges and increased scrutiny of waste management practices across the property.</p>
+        <p>In communal buildings, managing recycling behaviour is particularly difficult. Waste is disposed of anonymously, which means property managers often have no visibility into how bins are being used or when contamination is occurring.</p>
+        <p>As a result, landlords frequently carry the financial consequences without having the tools to prevent the problem.</p>
+        <h4>How EcoAbit Helps</h4>
+        <p>EcoAbit introduces a new layer of visibility into communal waste management.</p>
+        <p>The platform verifies recycling activity at the point of disposal and detects potential contamination events before they escalate into rejected collections.</p>
+        <p>When recycling streams begin to approach contamination thresholds, EcoAbit alerts property managers in real time, allowing them to intervene before collection.</p>
+        <p>This proactive approach helps buildings maintain cleaner recycling streams, reduce unnecessary waste costs and improve overall recycling performance.</p>
+        <p>In addition, EcoAbit automatically generates Digital Waste Transfer Notes (WTNs) for each collection event, creating a verifiable compliance record aligned with Environment Agency requirements.</p>
+        <p>This gives landlords and housing providers a clear audit trail of waste management activity while removing the administrative burden from their teams.</p>
+        <p class="ec-modal__link"><a href="https://www.gov.uk/government/news/simpler-household-recycling-rules-come-into-force-across-england" target="_blank" rel="noopener">Read the official government guidance on Simpler Recycling →</a></p>
+      </template>
+
+      <!-- Card 2: Minimum Energy Efficiency Standards -->
+      <div class="ec-card reveal reveal-delay-1"
+           data-ec-img="images/MEE.png.jpg"
+           data-ec-alt="Minimum Energy Efficiency Standards"
+           data-ec-category="Compliance &amp; Regulation"
+           data-ec-title="Minimum Energy Efficiency Standards"
+           data-ec-body="ec-body-2">
+        <div class="ec-card__img-wrap">
+          <img src="images/MEE.png.jpg" alt="Minimum Energy Efficiency Standards" class="ec-card__img" loading="lazy"/>
+        </div>
+        <div class="ec-card__footer">
+          <div class="ec-card__meta">
+            <p class="ec-card__category">Compliance &amp; Regulation</p>
+            <h3 class="ec-card__title">Minimum Energy Efficiency Standards</h3>
+          </div>
+          <button class="ec-card__plus" aria-label="Open card">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+          </button>
+        </div>
+      </div>
+      <template id="ec-body-2">
+        <p class="ec-modal__date">1 October 2030</p>
+        <p>In January 2026, the UK Government confirmed through the Warm Homes Plan that privately rented properties in England and Wales must achieve the equivalent of EPC Band C by 1 October 2030. This requirement applies to both new and existing tenancies, and landlords who fail to comply may face financial penalties of up to £30,000 per property.</p>
+        <p>For landlords managing large portfolios, meeting this requirement represents a significant operational challenge.</p>
+        <p>EPC ratings measure the physical efficiency of a building, such as insulation, heating systems and construction standards. However, the actual energy performance of a home is also shaped by how residents use energy in everyday life.</p>
+        <p>Two identical homes can produce very different levels of energy consumption depending on household behaviour.</p>
+        <p>Without visibility into how energy is used in practice, landlords are often expected to manage energy performance and sustainability targets without reliable operational insight.</p>
+        <h4>How EcoAbit Helps</h4>
+        <p>EcoAbit introduces a behavioural insight layer for residential energy performance.</p>
+        <p>The platform helps landlords understand how properties are performing in real-world conditions by translating household energy behaviour into clear, portfolio-level insights.</p>
+        <p>This allows housing providers to identify unusual consumption patterns, understand where behaviour-driven improvements may be needed, and prioritise interventions where they will have the greatest impact.</p>
+        <p>By turning everyday household behaviour into measurable sustainability data, EcoAbit helps landlords demonstrate meaningful progress toward energy performance targets and Net Zero commitments.</p>
+        <p>When investors, lenders or regulators ask for evidence of sustainability progress, EcoAbit provides verified insights across housing portfolios, helping organisations move beyond assumptions and surveys toward real operational understanding.</p>
+        <p class="ec-modal__link"><a href="https://www.gov.uk/guidance/domestic-private-rented-property-minimum-energy-efficiency-standard-landlord-guidance" target="_blank" rel="noopener">Read the official government guidance on MEES →</a></p>
+      </template>
+
+      <!-- Card 3: Renters' Rights Act -->
+      <div class="ec-card reveal reveal-delay-2"
+           data-ec-img="images/RRA.png.jpg"
+           data-ec-alt="Renters' Rights Act"
+           data-ec-category="Compliance &amp; Regulation"
+           data-ec-title="Renters' Rights Act"
+           data-ec-body="ec-body-3">
+        <div class="ec-card__img-wrap">
+          <img src="images/RRA.png.jpg" alt="Renters' Rights Act" class="ec-card__img" loading="lazy"/>
+        </div>
+        <div class="ec-card__footer">
+          <div class="ec-card__meta">
+            <p class="ec-card__category">Compliance &amp; Regulation</p>
+            <h3 class="ec-card__title">Renters' Rights Act</h3>
+          </div>
+          <button class="ec-card__plus" aria-label="Open card">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+          </button>
+        </div>
+      </div>
+      <template id="ec-body-3">
+        <p>The Renters' Rights Act represents the most significant reform to the UK private rented sector in decades. The legislation introduces major structural changes to how landlord–tenant relationships operate, including the abolition of Section 21 "no-fault" evictions, the transition toward periodic tenancies, and tighter controls on rent increases.</p>
+        <p>These reforms reflect a broader policy shift: greater transparency, accountability, and documented standards within the housing sector. As regulatory oversight increases, landlords and housing providers are expected to demonstrate clearer evidence of how properties are managed and how regulatory responsibilities are met.</p>
+        <p>At the same time, the UK's Net Zero commitments and new waste-management regulations are increasing the operational expectations placed on housing providers. Landlords are no longer responsible only for property maintenance; they are increasingly expected to show measurable environmental performance across their portfolios.</p>
+        <p>This creates a new operational challenge for the housing sector. Residents control day-to-day behaviours such as energy use and waste disposal, yet landlords carry the regulatory and financial responsibility for meeting environmental standards.</p>
+        <h4>How EcoAbit Helps</h4>
+        <p>EcoAbit addresses this structural gap by providing verified, household-level sustainability data across residential properties. By combining energy performance signals with verified recycling behaviour, the platform enables landlords and housing providers to measure, observe, and report sustainability performance across their portfolios with greater clarity and transparency.</p>
+        <p>In an environment of increasing regulation and accountability, reliable data is becoming an essential part of responsible property management.</p>
+        <p class="ec-modal__link"><a href="https://www.gov.uk/government/publications/guide-to-the-renters-rights-act/guide-to-the-renters-rights-act" target="_blank" rel="noopener">Read the official Guide to the Renters' Rights Act →</a></p>
+        <p class="ec-modal__link"><a href="https://www.gov.uk/government/publications/renters-rights-act-2025-implementation-roadmap" target="_blank" rel="noopener">Read the Government's implementation roadmap →</a></p>
+      </template>
+
+      <!-- Card 4: Environmental Protection, Duty of Care -->
+      <div class="ec-card reveal reveal-delay-3"
+           data-ec-img="images/EP.png.jpg"
+           data-ec-alt="Environmental Protection, Duty of Care"
+           data-ec-category="Compliance &amp; Regulation"
+           data-ec-title="Environmental Protection, Duty of Care"
+           data-ec-body="ec-body-4">
+        <div class="ec-card__img-wrap">
+          <img src="images/EP.png.jpg" alt="Environmental Protection, Duty of Care" class="ec-card__img" loading="lazy"/>
+        </div>
+        <div class="ec-card__footer">
+          <div class="ec-card__meta">
+            <p class="ec-card__category">Compliance &amp; Regulation</p>
+            <h3 class="ec-card__title">Environmental Protection, Duty of Care</h3>
+          </div>
+          <button class="ec-card__plus" aria-label="Open card">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+          </button>
+        </div>
+      </div>
+      <template id="ec-body-4">
+        <p>Under Section 34 of the Environmental Protection Act 1990, organisations that produce or manage controlled waste have a legal Duty of Care. This means every transfer of waste must be documented through a Waste Transfer Note (WTN) that records key details about the waste and the parties involved in the transfer.</p>
+        <p>These records must be kept for at least two years and must be available for inspection by the Environment Agency or local authorities at any time. Failure to maintain proper records can result in enforcement action and unlimited fines upon conviction.</p>
+        <p>For housing associations and property managers responsible for communal bin infrastructure across multiple estates, this obligation creates a significant administrative burden. Each property may generate multiple waste collections every week, requiring accurate Waste Transfer Notes to be recorded, stored, and retrievable for compliance purposes. Managing this process manually across dozens or hundreds of buildings can quickly become time-consuming, fragmented, and difficult to audit retrospectively.</p>
+        <h4>How EcoAbit Helps</h4>
+        <p>EcoAbit automates this process. Each verified waste collection event within the platform generates a structured digital record containing the collection date and time, property location, waste classification aligned to European Waste Classification (EWC) codes, estimated waste volume, and contractor details.</p>
+        <p>This creates a continuous digital Waste Transfer Note record for every participating property, accessible directly through the EcoAbit dashboard and exportable in a format suitable for regulatory inspection.</p>
+        <p>Instead of managing compliance through spreadsheets and paperwork, housing providers gain a clear, auditable waste record across their entire portfolio, reducing administrative workload while strengthening regulatory compliance.</p>
+        <p class="ec-modal__link"><a href="https://www.gov.uk/government/publications/waste-duty-of-care-code-of-practice" target="_blank" rel="noopener">Read the Government's Waste Duty of Care Code of Practice →</a></p>
+      </template>
+
+    </div><!-- /ec-cards -->
+
+    <!-- Expandable card modal -->
+    <div class="ec-modal" id="ecModal" role="dialog" aria-modal="true" aria-labelledby="ecModalTitle">
+      <div class="ec-modal__backdrop" id="ecModalBackdrop"></div>
+      <div class="ec-modal__card" id="ecModalCard">
+        <div class="ec-modal__img-wrap">
+          <img src="" alt="" class="ec-modal__img" id="ecModalImg"/>
+          <div class="ec-modal__img-fade"></div>
+        </div>
+        <div class="ec-modal__header">
+          <div>
+            <p class="ec-modal__category" id="ecModalCategory"></p>
+            <h3 class="ec-modal__title" id="ecModalTitle"></h3>
+          </div>
+          <button class="ec-card__plus ec-modal__close" id="ecModalClose" aria-label="Close card">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+          </button>
+        </div>
+        <div class="ec-modal__body" id="ecModalBody"></div>
+      </div>
+    </div>
+
+    <!-- Privacy feature cards -->
+    <div class="abt-cards-wrap abt-cards-wrap--standalone">
+      <div class="abt-cards">
+
+        <div class="priv-card reveal">
+          <div class="priv-card__img-wrap">
+            <img src="images/Personal.png.jpg" alt="No personal data is sold" class="priv-card__img" loading="lazy"/>
+          </div>
+          <div class="priv-card__body">
+            <h3 class="priv-card__title">No personal data is sold</h3>
+            <p class="priv-card__text">EcoAbit never sell your personal information to third parties. Your privacy is fully respected always.</p>
+          </div>
+        </div>
+
+        <div class="priv-card reveal reveal-delay-1">
+          <div class="priv-card__img-wrap">
+            <img src="images/Reporting.png.jpg" alt="Fully anonymised reporting" class="priv-card__img" loading="lazy"/>
+          </div>
+          <div class="priv-card__body">
+            <h3 class="priv-card__title">Fully anonymised reporting</h3>
+            <p class="priv-card__text">All data is aggregated and anonymised, so individual identities are never revealed in reports or analytics.</p>
+          </div>
+        </div>
+
+        <div class="priv-card reveal reveal-delay-2">
+          <div class="priv-card__img-wrap">
+            <img src="images/Collection.png.jpg" alt="Tenant consent-based data collection" class="priv-card__img" loading="lazy"/>
+          </div>
+          <div class="priv-card__body">
+            <h3 class="priv-card__title">Tenant consent-based data collection</h3>
+            <p class="priv-card__text">We collect data only with your explicit consent, giving you full control over what you share.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════
+     ABOUT STRIP — Vision split
+══════════════════════════════════════════════════════════ -->
+<section class="abt-section" id="about-strip">
+
+  <!-- ── Bottom: image left / text right ── -->
+  <div class="abt-split container">
+
+    <!-- Left: Netzero image + badge -->
+    <div class="abt-split__img-col reveal">
+      <div class="abt-badge">
+        <span class="abt-badge__num">8+</span>
+        <span class="abt-badge__label">Years Experience</span>
+      </div>
+      <img
+        src="images/Netzero.png.jpg"
+        alt="Net Zero Future — EcoAbit sustainability vision"
+        class="abt-split__img"
+        loading="lazy"
+      />
+    </div>
+
+    <!-- Right: text content -->
+    <div class="abt-split__text reveal reveal-delay-1">
+      <span class="abt-eyebrow">About EcoAbit</span>
+      <h2 class="abt-heading">Our Vision for a<br>Cleaner Planet</h2>
+      <p class="abt-body">A cleaner planet isn't built through targets alone, it's built through action, verified at the place it matters most: inside people's homes. Right now, millions of UK households are recycling, reducing energy, and living more carefully, with nothing to show for it and no way to prove it. EcoAbit changes that. We're creating a future where every sustainable household action is measured, rewarded, and trusted, contributing to a national picture that governments, landlords, and communities can actually rely on. Because when individuals are recognised for doing the right thing, the right thing becomes the norm.</p>
+
+      <div class="abt-pillars">
+        <div class="abt-pillar">
+          <div class="abt-pillar__icon">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <circle cx="10" cy="10" r="7.5" stroke="#012B20" stroke-width="1.6"/>
+              <path d="M2.5 10h15M10 2.5C8 5 7 7.5 7 10s1 5 3 7.5M10 2.5C12 5 13 7.5 13 10s-1 5-3 7.5" stroke="#012B20" stroke-width="1.4" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <h4 class="abt-pillar__title">Our Vision</h4>
+            <p class="abt-pillar__text">Our vision is to make sustainable behaviour measurable, rewarding, and universally recognised for every household, as trusted as a credit score.</p>
+          </div>
+        </div>
+        <div class="abt-pillar">
+          <div class="abt-pillar__icon">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <path d="M10 17C5 17 2 12 3 6c2.5 1 4.5 3 5 6 1-3 3.5-5.5 9-6-1 7-4 11-7 11z" stroke="#012B20" stroke-width="1.6" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div>
+            <h4 class="abt-pillar__title">Our Mission</h4>
+            <p class="abt-pillar__text">EcoAbit exists to make sustainable living count. We verify, score, and reward everyday household behaviour, giving residents proof, landlords data, and the UK a credible path to Net Zero.</p>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="abt-cta">Read More</a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════
+     FLIPPING CARDS SECTION
+══════════════════════════════════════════════════════════ -->
+<section class="flip-section">
+  <div class="container">
+    <h2 class="flip-section__title">Sustainability Tracking</h2>
+    <div class="flip-grid">
+
+      <!-- Card 1: Sustainability Tracking -->
+      <div class="flip-card reveal">
+        <div class="flip-card__inner">
+          <div class="flip-card__face flip-card__front">
+            <img src="images/ST.png.jpg" alt="Sustainability Tracking" class="flip-card__img" loading="lazy"/>
+            <div class="flip-card__front-body">
+              <h3 class="flip-card__title">Sustainability Tracking</h3>
+              <p class="flip-card__desc">EcoAbit verifies what residents actually do, not what they say they do.</p>
+            </div>
+          </div>
+          <div class="flip-card__face flip-card__back">
+            <p class="flip-card__back-text">EcoAbit turns everyday sustainability behaviour into verified data. Recycling habits and household energy use contribute to a household Eco-Score, updated every 30 days and based on measurable evidence rather than estimates.</p>
+            <a href="#impact-stats" class="flip-card__back-btn">See how verification works →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2: Portfolio Management -->
+      <div class="flip-card reveal reveal-delay-1">
+        <div class="flip-card__inner">
+          <div class="flip-card__face flip-card__front">
+            <img src="images/PM.png.jpg" alt="Portfolio Management" class="flip-card__img" loading="lazy"/>
+            <div class="flip-card__front-body">
+              <h3 class="flip-card__title">Portfolio Management</h3>
+              <p class="flip-card__desc">Portfolio-Wide Compliance, Zero Admin.</p>
+            </div>
+          </div>
+          <div class="flip-card__face flip-card__back">
+            <p class="flip-card__back-text">One dashboard across every property you manage. EcoAbit automatically generates ESG reports, Digital Waste Transfer Notes, contamination alerts, and energy performance insights, without manual data collection. When regulators, councils, or investors ask for evidence, your compliance data is already organised and ready.</p>
+            <a href="#property-owners" class="flip-card__back-btn">Built for landlords →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3: Tenant Rewards -->
+      <div class="flip-card reveal reveal-delay-2">
+        <div class="flip-card__inner">
+          <div class="flip-card__face flip-card__front">
+            <img src="images/Reward.png.jpg" alt="Tenant Rewards" class="flip-card__img" loading="lazy"/>
+            <div class="flip-card__front-body">
+              <h3 class="flip-card__title">Tenant Rewards</h3>
+              <p class="flip-card__desc">Rewards That Make Residents Want to Participate.</p>
+            </div>
+          </div>
+          <div class="flip-card__face flip-card__back">
+            <p class="flip-card__back-text">When a resident reaches an Eco-Score milestone, rewards trigger automatically. No forms, no claims, no extra steps. When doing the right thing is rewarded, residents stay engaged and participation becomes sustainable.</p>
+            <a href="#property-owners" class="flip-card__back-btn">See how rewards work →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4: Net Zero Goals -->
+      <div class="flip-card reveal reveal-delay-1">
+        <div class="flip-card__inner">
+          <div class="flip-card__face flip-card__front">
+            <img src="images/NZ.png.jpg" alt="Net Zero Goals" class="flip-card__img" loading="lazy"/>
+            <div class="flip-card__front-body">
+              <h3 class="flip-card__title">Net Zero Goals</h3>
+              <p class="flip-card__desc">Verified Progress Toward Net Zero.</p>
+            </div>
+          </div>
+          <div class="flip-card__face flip-card__back">
+            <p class="flip-card__back-text">Sustainability targets require more than ambition, they require verified data. EcoAbit transforms everyday household into structured, reportable sustainability metrics aligned with UK Net Zero policy. The result is credible data ready for ESG reporting, council compliance, and green finance frameworks.</p>
+            <a href="#about-strip" class="flip-card__back-btn">Our impact →</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════
+     HOW IT WORKS
+══════════════════════════════════════════════════════════ -->
+<section class="hiw-section" id="how-it-works">
+  <div class="hiw-bg" aria-hidden="true"></div>
+  <div class="container">
+
+    <!-- Section header -->
+    <div class="hiw-header reveal">
+      <h2 class="hiw-title">HOW IT WORKS</h2>
+      <p class="hiw-subtitle">Four simple steps to a verified, rewarded sustainable lifestyle.</p>
+    </div>
+
+    <!-- Horizontal 4-step timeline -->
+    <div class="hiw-horizontal">
+
+      <!-- STEP 01 -->
+      <div class="hiw-col reveal reveal-delay-1">
+        <div class="hiw-col__top">
+          <span class="hiw-col__tag">STEP</span>
+          <div class="hiw-col__num">01</div>
+        </div>
+        <div class="hiw-node-row">
+          <div class="hiw-node"></div>
+        </div>
+        <p class="hiw-col__text">The landlord registers their property on the EcoAbit platform. Tenants then receive a personalised invitation to join, with participation entirely optional and based on explicit consent.</p>
+        <div class="hiw-col__illus">
+          <img src="images/property.png" alt="Register property" class="hiw-col__illus-img" loading="lazy"/>
+        </div>
+      </div>
+
+      <!-- STEP 02 -->
+      <div class="hiw-col reveal reveal-delay-2">
+        <div class="hiw-col__top">
+          <span class="hiw-col__tag">STEP</span>
+          <div class="hiw-col__num">02</div>
+        </div>
+        <div class="hiw-node-row">
+          <div class="hiw-node"></div>
+        </div>
+        <p class="hiw-col__text">Resident verifies recycling and energy behaviour through the EcoAbit app, generating a transparent, auditable data trail.</p>
+        <div class="hiw-col__illus">
+          <img src="images/Recycle.png" alt="Verify recycling behaviour" class="hiw-col__illus-img" loading="lazy"/>
+        </div>
+      </div>
+
+      <!-- STEP 03 -->
+      <div class="hiw-col reveal reveal-delay-3">
+        <div class="hiw-col__top">
+          <span class="hiw-col__tag">STEP</span>
+          <div class="hiw-col__num">03</div>
+        </div>
+        <div class="hiw-node-row">
+          <div class="hiw-node"></div>
+        </div>
+        <p class="hiw-col__text">Eco-Score is calculated and updated every 30 days from verified data, giving every resident a transparent, portable sustainability rating.</p>
+        <div class="hiw-col__illus">
+          <img src="images/rating.png" alt="Eco-Score rating" class="hiw-col__illus-img" loading="lazy"/>
+        </div>
+      </div>
+
+      <!-- STEP 04 -->
+      <div class="hiw-col reveal reveal-delay-4">
+        <div class="hiw-col__top">
+          <span class="hiw-col__tag">STEP</span>
+          <div class="hiw-col__num">04</div>
+        </div>
+        <div class="hiw-node-row">
+          <div class="hiw-node"></div>
+        </div>
+        <p class="hiw-col__text">Rewards triggered automatically. Tenants in the Green Band receive rent credits, vouchers, and partner benefits — no claim required.</p>
+        <div class="hiw-col__illus">
+          <img src="images/gift.png" alt="Rewards" class="hiw-col__illus-img" loading="lazy"/>
+        </div>
+      </div>
+
+    </div><!-- end hiw-horizontal -->
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════
+     MEASURABLE IMPACT — Onboarding checklist card
+══════════════════════════════════════════════════════════ -->
+<section class="ob-section" id="about">
+  <canvas class="ob-section__canvas" id="obMapCanvas" aria-hidden="true"></canvas>
+  <div class="ob-section__overlay"></div>
+
+  <div class="container ob-section__inner">
+    <div class="ob-card reveal">
+
+      <!-- LEFT: title + checklist -->
+      <div class="ob-card__left">
+        <h2 class="ob-card__title">Measurable Impact, Real Results.</h2>
+        <p class="ob-card__desc">EcoAbit turns everyday household actions into verified sustainability data. Landlords gain measurable environmental performance insights, while residents see their positive habits translated into real rewards.</p>
+
+        <ul class="ob-checklist">
+          <li class="ob-checklist__item">
+            <svg class="ob-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <span>Real-time sustainability scoring</span>
+          </li>
+          <li class="ob-checklist__item">
+            <svg class="ob-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <span>Verified recycling & energy data</span>
+          </li>
+          <li class="ob-checklist__item">
+            <svg class="ob-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <span>Portfolio-wide ESG reporting</span>
+          </li>
+          <li class="ob-checklist__item">
+            <svg class="ob-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <span>Automated tenant rewards</span>
+          </li>
+          <li class="ob-checklist__item">
+            <svg class="ob-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <span>Tamper-proof data verification</span>
+          </li>
+          <li class="ob-checklist__item">
+            <svg class="ob-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <span>UK regulatory compliance ready</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- RIGHT: video thumbnail -->
+      <div class="ob-card__right">
+        <button class="ob-video-thumb" id="obVideoBtn" aria-label="Play onboarding video">
+          <img src="images/About.png.png" alt="Onboarding video thumbnail" class="ob-video-thumb__img"/>
+          <div class="ob-video-thumb__overlay">
+            <div class="ob-video-thumb__play">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                <polygon points="9,6 23,14 9,22" fill="#ffffff"/>
+              </svg>
+            </div>
+            <p class="ob-video-thumb__label">Onboarding Video</p>
+          </div>
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Video modal -->
+  <div class="ob-modal" id="obModal" role="dialog" aria-modal="true" aria-label="Onboarding video">
+    <div class="ob-modal__backdrop" id="obModalBackdrop"></div>
+    <div class="ob-modal__content">
+      <button class="ob-modal__close" id="obModalClose" aria-label="Close video">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="ob-modal__video">
+        <div class="ob-modal__placeholder">
+          <p>Video coming soon</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+
+
+<!-- ══════════════════════════════════════════════════════════
+     BUILT FOR PROPERTY OWNERS — Carousel
+══════════════════════════════════════════════════════════ -->
+<section class="po-section" id="landlords">
+  <div class="po-carousel reveal">
+
+    <!-- Slides -->
+    <div class="po-slides">
+
+      <!-- Slide 1 -->
+      <div class="po-slide active" data-index="0">
+        <div class="po-card__img-wrap">
+          <img src="images/Landlord.png.jpg" alt="Property owner holding keys" class="po-card__img" loading="lazy"/>
+        </div>
+        <div class="po-card__body">
+          <span class="po-card__eyebrow">For Landlords, Housing Associations &amp; Councils</span>
+          <h2 class="po-card__heading">Built for<br>Property Operators</h2>
+          <p class="po-card__text">EcoAbit gives landlords, housing associations, and local authorities a single platform to monitor and improve sustainability performance across their housing portfolios.</p>
+          <p class="po-card__text">The platform verifies household recycling behaviour and energy efficiency, turning everyday tenant actions into measurable sustainability data.</p>
+          <ul class="po-card__list">
+            <li>Verified Eco-Scores for every property</li>
+            <li>Automated ESG and compliance reporting</li>
+            <li>Reduce recycling contamination and landfill costs</li>
+            <li>Incentivise residents to adopt sustainable habits</li>
+          </ul>
+          <p class="po-card__text">Manage sustainability performance across your housing portfolio, without entering a single home.</p>
+          <a href="#contact" class="po-card__cta">Get Started</a>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="po-slide" data-index="1">
+        <div class="po-card__img-wrap">
+          <img src="images/TenantC.png.jpg" alt="Residents and rewards" class="po-card__img" loading="lazy"/>
+        </div>
+        <div class="po-card__body">
+          <span class="po-card__eyebrow">Residents &amp; Rewards</span>
+          <h2 class="po-card__heading">Built for<br>Residents Too</h2>
+          <p class="po-card__text">EcoAbit rewards everyday sustainable behaviour. Residents earn a verified Eco-Score by improving recycling habits and reducing energy waste. Those scores unlock real benefits.</p>
+          <ul class="po-card__list">
+            <li>Rent discounts through partner landlords</li>
+            <li>Retail rewards and vouchers</li>
+            <li>Verified Eco-Score that moves with you</li>
+            <li>Recognition for sustainable living</li>
+          </ul>
+          <a href="#contact" class="po-card__cta">Get Started</a>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="po-slide" data-index="2">
+        <div class="po-card__img-wrap">
+          <img src="images/Edge.png.jpg" alt="Verified sustainability data" class="po-card__img" loading="lazy"/>
+        </div>
+        <div class="po-card__body">
+          <span class="po-card__eyebrow">Verified Sustainability — Trust &amp; Technology</span>
+          <h2 class="po-card__heading">Verified<br>Sustainability Data</h2>
+          <p class="po-card__text">EcoAbit verifies sustainability behaviour at the household level using smart technology.</p>
+          <p class="po-card__text">Every Eco-Score is built from independently verified data rather than estimates or self-reporting.</p>
+          <ul class="po-card__list">
+            <li>Verified recycling activity</li>
+            <li>Household energy behaviour insights</li>
+            <li>Building and portfolio-level sustainability insights</li>
+            <li>No cameras inside homes</li>
+          </ul>
+          <a href="#contact" class="po-card__cta">Explore</a>
+        </div>
+      </div>
+
+      <!-- Slide 4 -->
+      <div class="po-slide" data-index="3">
+        <div class="po-card__img-wrap">
+          <img src="images/Sustain.png.jpg" alt="ESG reporting and insights" class="po-card__img" loading="lazy"/>
+        </div>
+        <div class="po-card__body">
+          <span class="po-card__eyebrow">ESG Reporting &amp; Insights</span>
+          <h2 class="po-card__heading">Actionable<br>Sustainability Insights</h2>
+          <p class="po-card__text">EcoAbit turns household data into powerful insights for property operators and communities.</p>
+          <ul class="po-card__list">
+            <li>Automated ESG reporting</li>
+            <li>Digital Waste Transfer Notes</li>
+            <li>Recycling contamination monitoring</li>
+            <li>Sustainability heatmaps by building or region</li>
+          </ul>
+          <a href="#contact" class="po-card__cta">Explore</a>
+        </div>
+      </div>
+
+    </div><!-- /po-slides -->
+
+    <!-- Dot navigation -->
+    <div class="po-dots" role="tablist" aria-label="Carousel navigation">
+      <button class="po-dot active" data-dot="0" aria-label="Slide 1" role="tab"></button>
+      <button class="po-dot"        data-dot="1" aria-label="Slide 2" role="tab"></button>
+      <button class="po-dot"        data-dot="2" aria-label="Slide 3" role="tab"></button>
+      <button class="po-dot"        data-dot="3" aria-label="Slide 4" role="tab"></button>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     MANAGEMENT
+══════════════════════════════════════════════════════════ -->
+<section class="mgmt-section" id="management">
+  <div class="mgmt-inner">
+
+    <!-- Top header -->
+    <div class="mgmt-header reveal">
+      <h2 class="mgmt-heading">Turning Everyday Sustainability<br>into Verified Impact</h2>
+      <p class="mgmt-subtext">EcoAbit helps residents, landlords, and housing providers measure and reward sustainable behaviour, using verified recycling and energy data to turn everyday habits into real impact.</p>
+    </div>
+
+    <!-- Three-column layout -->
+    <div class="mgmt-cols">
+
+      <!-- Left features -->
+      <div class="mgmt-features mgmt-features--left">
+        <div class="mgmt-feat reveal reveal-delay-1">
+          <div class="mgmt-feat__icon">
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+              <rect x="3" y="3" width="7" height="7" rx="1.5" stroke="#CCFF00" stroke-width="1.8"/>
+              <rect x="12" y="3" width="7" height="7" rx="1.5" stroke="#CCFF00" stroke-width="1.8"/>
+              <rect x="3" y="12" width="7" height="7" rx="1.5" stroke="#CCFF00" stroke-width="1.8"/>
+              <path d="M12 15.5h7M15.5 12v7" stroke="#CCFF00" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="mgmt-feat__title">Verified Household Behaviour</h3>
+            <p class="mgmt-feat__desc">EcoAbit verifies real recycling behaviour at the point of disposal, creating the first household-level sustainability data layer for housing.</p>
+          </div>
+        </div>
+        <div class="mgmt-feat reveal reveal-delay-2">
+          <div class="mgmt-feat__icon">
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+              <path d="M11 3 L3 7 v5 c0 4.4 3.4 8.5 8 9.5 4.6-1 8-5.1 8-9.5 V7 Z" stroke="#CCFF00" stroke-width="1.8" stroke-linejoin="round"/>
+              <path d="M7.5 11l2.5 2.5 4.5-4.5" stroke="#CCFF00" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="mgmt-feat__title">Eco-Score Sustainability Rating</h3>
+            <p class="mgmt-feat__desc">A dynamic Eco-Score tracks energy efficiency and recycling habits, giving residents a measurable sustainability profile that travels with them across homes.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Centre image -->
+      <div class="mgmt-img-wrap reveal">
+        <img
+          src="images/Management.png.jpg"
+          alt="Verified sustainability impact"
+          class="mgmt-img"
+          loading="lazy"
+        />
+      </div>
+
+      <!-- Right features -->
+      <div class="mgmt-features mgmt-features--right">
+        <div class="mgmt-feat reveal reveal-delay-1">
+          <div class="mgmt-feat__icon">
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+              <path d="M12 3L4 7v6c0 4 3.5 7.7 8 9 4.5-1.3 8-5 8-9V7L12 3z" stroke="#CCFF00" stroke-width="1.8" stroke-linejoin="round"/>
+              <path d="M9 12l2 2 4-4" stroke="#CCFF00" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="mgmt-feat__title">Rewards for Sustainable Living</h3>
+            <p class="mgmt-feat__desc">Residents earn real incentives such as rent discounts, vouchers, and partner rewards when their Eco-Score improves.</p>
+          </div>
+        </div>
+        <div class="mgmt-feat reveal reveal-delay-2">
+          <div class="mgmt-feat__icon">
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+              <rect x="3" y="5" width="16" height="12" rx="2" stroke="#CCFF00" stroke-width="1.8"/>
+              <path d="M7 9h8M7 12h5" stroke="#CCFF00" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="mgmt-feat__title">ESG Data for Landlords</h3>
+            <p class="mgmt-feat__desc">Housing providers receive verified sustainability data and reporting tools to support compliance, ESG reporting, and Net Zero targets.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════
+     CONTACT — Let's connect
+══════════════════════════════════════════════════════════ -->
+<section class="contact-section" id="contact">
+  <div class="container">
+
+  <!-- Left: heading + intro -->
+  <div class="contact-intro">
+    <h2 class="contact-intro__heading">Let's connect</h2>
+    <p class="contact-intro__body">We're here to help and answer any question you might have. We look forward to hearing from you.</p>
+    <img src="images/Connect.png.jpg" alt="Connect with EcoAbit" class="contact-intro__img">
+  </div>
+
+  <!-- Right: contact method cards -->
+  <ul class="contact-methods">
+
+    <li class="contact-method">
+      <div class="contact-method__icon">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" width="24" height="24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0112 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 013 12c0-1.605.42-3.113 1.157-4.418" />
+        </svg>
+      </div>
+      <h3 class="contact-method__title">Join our community</h3>
+      <p class="contact-method__desc">Connect with other EcoAbit users, share tips, and stay up to date with the latest sustainability news.</p>
+      <a href="#" class="contact-method__link">
+        Join our Community
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" width="18" height="18">
+          <path fill-rule="evenodd" d="M5 10a.75.75 0 01.75-.75h6.638L10.23 7.29a.75.75 0 111.04-1.08l3.5 3.25a.75.75 0 010 1.08l-3.5 3.25a.75.75 0 11-1.04-1.08l2.158-1.96H5.75A.75.75 0 015 10z" clip-rule="evenodd" />
+        </svg>
+      </a>
+    </li>
+
+    <li class="contact-method">
+      <div class="contact-method__icon">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M22 16.92v3a2 2 0 01-2.18 2A19.79 19.79 0 013.09 5.18 2 2 0 015.07 3h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L9.09 10.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <h3 class="contact-method__title">Call us directly</h3>
+      <p class="contact-method__desc">Speak to a member of our team Monday to Friday, 8am–5pm. We're always happy to help.</p>
+      <a href="tel:+447876159834" class="contact-method__link">
+        +44 7876 159834
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" width="18" height="18">
+          <path fill-rule="evenodd" d="M5 10a.75.75 0 01.75-.75h6.638L10.23 7.29a.75.75 0 111.04-1.08l3.5 3.25a.75.75 0 010 1.08l-3.5 3.25a.75.75 0 11-1.04-1.08l2.158-1.96H5.75A.75.75 0 015 10z" clip-rule="evenodd" />
+        </svg>
+      </a>
+    </li>
+
+    <li class="contact-method">
+      <div class="contact-method__icon">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" width="24" height="24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+        </svg>
+      </div>
+      <h3 class="contact-method__title">Send us an email</h3>
+      <p class="contact-method__desc">Drop us a message any time and we'll get back to you within one business day.</p>
+      <a href="mailto:info@ecoabit.com" class="contact-method__link">
+        info@ecoabit.com
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" width="18" height="18">
+          <path fill-rule="evenodd" d="M5 10a.75.75 0 01.75-.75h6.638L10.23 7.29a.75.75 0 111.04-1.08l3.5 3.25a.75.75 0 010 1.08l-3.5 3.25a.75.75 0 11-1.04-1.08l2.158-1.96H5.75A.75.75 0 015 10z" clip-rule="evenodd" />
+        </svg>
+      </a>
+    </li>
+
+  </ul>
+
+  </div><!-- /.container -->
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════
+     FOOTER
+══════════════════════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+
+      <!-- Col 1: Brand -->
+      <div class="footer__brand">
+        <div class="footer__brand__logo">
+          <img src="images/logo.png.png" alt="EcoAbit" />
+        </div>
+        <p>The UK's behavioural sustainability platform for the residential housing market — making verified household sustainability measurable, rewarding, and reportable.</p>
+        <ul class="footer__social-list">
+          <li>
+            <a href="https://www.linkedin.com/company/ecoabit" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+              <span>LinkedIn</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/ecoabitltd?igsh=MWV0dzZkYzQ1ZXU2aw==" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+              <span>Instagram</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Col 2: Platform -->
+      <div class="footer__col">
+        <h5>Platform</h5>
+        <ul>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#tenants">For Tenants</a></li>
+          <li><a href="#landlords">For Landlords</a></li>
+          <li><a href="#agencies">For Agencies</a></li>
+          <li><a href="#councils">For Councils</a></li>
+          <li><a href="#data">Data &amp; Insights</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 3: Company -->
+      <div class="footer__col">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="#">About EcoAbit</a></li>
+          <li><a href="#partners">Partners</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 4: Newsletter -->
+      <div class="footer__col footer__newsletter">
+        <h5>Subscribe to our newsletter</h5>
+        <p class="footer__newsletter-desc">Get the latest sustainability insights and EcoAbit updates delivered to your inbox.</p>
+        <form class="footer__subscribe-form" id="newsletterForm" novalidate>
+          <div class="footer__subscribe-wrap">
+            <input
+              type="email"
+              name="email"
+              placeholder="Your email address"
+              aria-label="Email for newsletter"
+              class="footer__subscribe-input"
+              required
+            />
+            <button type="submit" class="footer__subscribe-btn">Subscribe</button>
+          </div>
+          <p class="footer__subscribe-feedback" id="newsletterFeedback"></p>
+        </form>
+      </div>
+
+    </div><!-- /.footer__grid -->
+
+    <div class="footer__bottom">
+      <span>© 2026 EcoAbit Ltd. Registered in England &amp; Wales.</span>
+      <div class="footer__bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms</a>
+        <a href="#">Cookies</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+<!-- ══════════════════════════════════════════════════════════
+     COOKIE BANNER
+══════════════════════════════════════════════════════════ -->
+<div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie consent" aria-live="polite">
+  <p class="cookie-banner__text">
+    We use cookies to improve your experience and analyse platform usage. No tracking fires until you give consent.
+    Read our <a href="#">Cookie Policy</a> and <a href="#">Privacy Policy</a>.
+  </p>
+  <div class="cookie-banner__btns">
+    <button class="btn btn-outline btn-sm" id="cookieDecline">Decline</button>
+    <button class="btn btn-primary btn-sm" id="cookieAccept">Accept Cookies</button>
+  </div>
+</div>
+
+
+<!-- ── Coming Soon Modal ── -->
+<div class="cs-overlay" id="csOverlay" role="dialog" aria-modal="true" aria-labelledby="csTitle">
+  <div class="cs-overlay__backdrop" id="csBackdrop"></div>
+  <div class="cs-card">
+    <button class="cs-card__close" id="csClose" aria-label="Close">
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M1 1l12 12M13 1L1 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+
+    <div class="cs-glow" aria-hidden="true"></div>
+
+    <h1 class="cs-title" id="csTitle">Coming soon.</h1>
+    <p class="cs-desc">
+      Your everyday habits can power a greener future.<br>
+      EcoAbit is creating a platform where recycling right and using energy responsibly earns real rewards.<br>
+      Join the waiting list and be among the first households to experience EcoAbit.
+    </p>
+
+    <!-- Progress bar -->
+    <div class="cs-progress" role="progressbar" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
+      <div class="cs-progress__track">
+        <div class="cs-progress__fill"></div>
+        <span class="cs-progress__label">25%</span>
+      </div>
+    </div>
+
+    <!-- Email form -->
+    <form class="cs-form" id="csForm" novalidate>
+      <input type="email" class="cs-form__input" placeholder="Enter your e-mail address" aria-label="Email address" required/>
+      <button type="submit" class="cs-form__btn">Notify Me</button>
+    </form>
+    <p class="cs-form__success" id="csSuccess" aria-live="polite"></p>
+
+    <!-- Social links -->
+    <div class="cs-social">
+      <a href="https://www.linkedin.com/company/ecoabit" target="_blank" rel="noopener" class="cs-social__btn cs-social__btn--li" aria-label="LinkedIn">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+        LinkedIn
+      </a>
+      <button class="cs-social__btn cs-social__btn--fb" aria-label="Facebook">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+        Facebook
+      </button>
+      <button class="cs-social__btn cs-social__btn--wa" aria-label="WhatsApp">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.135.562 4.14 1.542 5.876L0 24l6.305-1.508A11.955 11.955 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.886 0-3.65-.502-5.17-1.377l-.37-.22-3.742.894.944-3.643-.241-.384A9.97 9.97 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+        WhatsApp
+      </button>
+      <a href="https://www.instagram.com/ecoabitltd?igsh=MWV0dzZkYzQ1ZXU2aw==" target="_blank" rel="noopener" class="cs-social__btn cs-social__btn--ig" aria-label="Instagram">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" fill="none" stroke="#fff" stroke-width="1.5"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+        Instagram
+      </a>
+      <button class="cs-social__btn cs-social__btn--tt" aria-label="TikTok">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.52V6.76a4.85 4.85 0 01-1.01-.07z"/></svg>
+        TikTok
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- ── Landlord Auth Modal ── -->
+<div class="auth-modal" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authModalTitle">
+  <div class="auth-modal__backdrop" id="authModalBackdrop"></div>
+  <div class="auth-modal__card">
+    <!-- Close -->
+    <button class="auth-modal__close" id="authModalClose" aria-label="Close">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M1 1l14 14M15 1L1 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+
+    <!-- Left brand panel -->
+    <div class="auth-brand">
+      <img src="images/logo.png.png" alt="EcoAbit" class="auth-brand__logo"/>
+      <p class="auth-brand__tagline">Verified sustainability<br>for the UK housing market.</p>
+      <ul class="auth-brand__perks">
+        <li>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="8" fill="rgba(255,255,255,0.18)"/><path d="M4.5 8l2.5 2.5 4-4.5" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Track your Eco-Score in real time
+        </li>
+        <li>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="8" fill="rgba(255,255,255,0.18)"/><path d="M4.5 8l2.5 2.5 4-4.5" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Compliance evidence at a glance
+        </li>
+        <li>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="8" fill="rgba(255,255,255,0.18)"/><path d="M4.5 8l2.5 2.5 4-4.5" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Unlock rewards for green behaviour
+        </li>
+      </ul>
+    </div>
+
+    <!-- Right form panel -->
+    <div class="auth-forms-wrap">
+
+      <!-- Animated toggle switch -->
+      <div class="auth-switch" role="tablist">
+        <span class="auth-switch__pill" aria-hidden="true"></span>
+        <button class="auth-switch__btn active" data-tab="signup" role="tab" aria-selected="true">Sign Up</button>
+        <button class="auth-switch__btn" data-tab="login" role="tab" aria-selected="false">Log In</button>
+      </div>
+
+      <!-- Sign Up panel -->
+      <div class="auth-panel" id="authFormSignup">
+        <h2 class="auth-panel__title" id="authModalTitle">Create your account</h2>
+        <button type="button" class="auth-google">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M17.64 9.2c0-.637-.057-1.251-.164-1.84H9v3.481h4.844c-.209 1.125-.843 2.078-1.796 2.716v2.259h2.908c1.702-1.567 2.684-3.875 2.684-6.615z" fill="#4285F4"/><path d="M9 18c2.43 0 4.467-.806 5.956-2.18l-2.908-2.259c-.806.54-1.837.86-3.048.86-2.344 0-4.328-1.584-5.036-3.711H.957v2.332A8.997 8.997 0 009 18z" fill="#34A853"/><path d="M3.964 10.71A5.41 5.41 0 013.682 9c0-.593.102-1.17.282-1.71V4.958H.957A8.996 8.996 0 000 9c0 1.452.348 2.827.957 4.042l3.007-2.332z" fill="#FBBC05"/><path d="M9 3.58c1.321 0 2.508.454 3.44 1.345l2.582-2.58C13.463.891 11.426 0 9 0A8.997 8.997 0 00.957 4.958L3.964 6.29C4.672 4.163 6.656 3.58 9 3.58z" fill="#EA4335"/></svg>
+          Continue with Google
+        </button>
+        <div class="auth-divider"><span>or continue with email</span></div>
+        <form novalidate>
+          <div class="auth-field">
+            <label for="suName">Full Name</label>
+            <input type="text" id="suName" placeholder="Jane Smith" autocomplete="name" required/>
+          </div>
+          <div class="auth-field">
+            <label for="suEmail">Email Address</label>
+            <input type="email" id="suEmail" placeholder="jane@company.com" autocomplete="email" required/>
+          </div>
+          <div class="auth-field">
+            <label for="suPassword">Password</label>
+            <input type="password" id="suPassword" placeholder="Create a strong password" autocomplete="new-password" required/>
+          </div>
+          <button type="submit" class="auth-submit">Create Account</button>
+        </form>
+        <p class="auth-terms">By signing up you agree to our <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>.</p>
+      </div>
+
+      <!-- Log In panel -->
+      <div class="auth-panel auth-panel--hidden" id="authFormLogin">
+        <h2 class="auth-panel__title">Welcome back</h2>
+        <button type="button" class="auth-google">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M17.64 9.2c0-.637-.057-1.251-.164-1.84H9v3.481h4.844c-.209 1.125-.843 2.078-1.796 2.716v2.259h2.908c1.702-1.567 2.684-3.875 2.684-6.615z" fill="#4285F4"/><path d="M9 18c2.43 0 4.467-.806 5.956-2.18l-2.908-2.259c-.806.54-1.837.86-3.048.86-2.344 0-4.328-1.584-5.036-3.711H.957v2.332A8.997 8.997 0 009 18z" fill="#34A853"/><path d="M3.964 10.71A5.41 5.41 0 013.682 9c0-.593.102-1.17.282-1.71V4.958H.957A8.996 8.996 0 000 9c0 1.452.348 2.827.957 4.042l3.007-2.332z" fill="#FBBC05"/><path d="M9 3.58c1.321 0 2.508.454 3.44 1.345l2.582-2.58C13.463.891 11.426 0 9 0A8.997 8.997 0 00.957 4.958L3.964 6.29C4.672 4.163 6.656 3.58 9 3.58z" fill="#EA4335"/></svg>
+          Continue with Google
+        </button>
+        <div class="auth-divider"><span>or continue with email</span></div>
+        <form novalidate>
+          <div class="auth-field">
+            <label for="liEmail">Email Address</label>
+            <input type="email" id="liEmail" placeholder="jane@company.com" autocomplete="email" required/>
+          </div>
+          <div class="auth-field auth-field--password">
+            <label for="liPassword">
+              Password
+              <a href="#" class="auth-forgot">Forgot password?</a>
+            </label>
+            <input type="password" id="liPassword" placeholder="Your password" autocomplete="current-password" required/>
+          </div>
+          <button type="submit" class="auth-submit">Log In</button>
+        </form>
+      </div>
+
+    </div><!-- /auth-forms-wrap -->
+  </div>
+</div>
+
+
+<script src="js/main.js?v=2"></script>
+
+<script>
+  // Heatmap illustrative grid
+  (function() {
+    const mock = document.getElementById('heatmapMock');
+    if (!mock) return;
+    const colors = [
+      '#1A9E2E','#1A9E2E','#2DB840','#2DB840',
+      '#E8961A','#E8961A','#F0B040',
+      '#D93A2A','#E05040',
+      '#E2E6DE','#E2E6DE'
+    ];
+    const opacities = [1, 0.85, 0.7, 0.9, 0.6, 0.95, 0.75, 0.5];
+    for (let i = 0; i < 60; i++) {
+      const cell = document.createElement('div');
+      cell.className = 'hm-cell';
+      const c = colors[Math.floor(Math.random() * colors.length)];
+      const o = opacities[Math.floor(Math.random() * opacities.length)];
+      cell.style.background = c;
+      cell.style.opacity = o;
+      mock.appendChild(cell);
+    }
+  })();
+</script>
+
+
+</body>
+</html>
